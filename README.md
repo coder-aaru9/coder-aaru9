@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=220&section=header&text=Aryan%20Mishra&fontSize=55&fontColor=ffffff&fontAlignY=32&desc=Curious%20today%2C%20better%20tomorrow&descAlignY=58&descSize=18" width="100%" alt="Aryan Mishra" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D9488&height=220&section=header&text=Aryan%20Mishra&fontSize=55&fontColor=ffffff&fontAlignY=32&desc=Curious%20today%2C%20better%20tomorrow&descAlignY=58&descSize=18" width="100%" alt="Aryan Mishra" />
 </p>
 
 <br>
