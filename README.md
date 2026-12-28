@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=220&section=header&text=Aryan%20Mishra&fontSize=55&fontColor=ffffff&desc=Curious%20today%2C%20better%20tomorrow&descAlignY=55&descSize=18" width="100%" alt="Aryan Mishra" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=220&section=header&text=Aryan%20Mishra&fontSize=55&fontColor=ffffff&fontAlignY=32&desc=Curious%20today%2C%20better%20tomorrow&descAlignY=58&descSize=18" width="100%" alt="Aryan Mishra" />
 </p>
+
+<br>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pillai%20College%20of%20Engineering-1st%20Year%20B.Tech%20Computer-2563EB?style=for-the-badge" alt="College" />
