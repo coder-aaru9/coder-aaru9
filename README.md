@@ -63,4 +63,4 @@ exploring:
 
 <p align="center"><i>"Curious today, better tomorrow"</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=BE123C&height=120&section=footer" width="100%" alt="" />
